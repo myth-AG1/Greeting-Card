@@ -1,0 +1,26 @@
+.container{
+    box-shadow: 0 1px 22px 22px aliceblue;
+    border-radius: 80px;
+    width: 500px;
+    padding: 70px;
+    margin: 18%;
+    background-color: brown;
+    color: aliceblue;
+    font-family: monospace;
+    background: linear-gradient(340deg,blanchedalmond, brown);
+    height: 20vh;
+}
+body{
+    background-color: antiquewhite;
+}
+
+button{
+    border-radius: 40px;
+    box-shadow: 0 0 10px blanchedalmond;
+    margin-top: 50px;
+    font-size: x-large;
+    background-color: antiquewhite;
+    color: blueviolet;
+    border: transparent;
+    padding: 10px;
+}
